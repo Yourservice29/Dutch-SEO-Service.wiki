@@ -3,7 +3,7 @@
 
 We are a full Internet service provider: All TLD domain registration ( wordwide extentions ), High end hosting, Webdesign and web development. Experts in online marketing, our seo experts have more than 20 years experience in of page linkbuilding campagne to increase your linkprofile, as on page website optimization. Mathé Hoogeboom is the seo expert in Holland, and he like to shared his knowledge by several articles in Harvard University and Berkeley university website. To post articles on those sites only accepted and validated when your have authority in your branch , market or profession. We are the best [Dutch SEO Service](https://www.httpmarketing.nl/).
 
-**[IMPROVE GOOGLE RANKING](https://www.httpmarketing.nl/)**
+**IMPROVE GOOGLE RANKING**
 
 Search engine optimization improves the website in such a way that it becomes easier to find in search engines such as Google. Issues such as texts and images, the technical operation and the authority of a domain are structurally optimized. Over time, the website will therefore score higher on Google when relevant search terms are entered, which leads to an increase in visitors. Search engine optimization is also known as search engine optimization (SEO).
 
